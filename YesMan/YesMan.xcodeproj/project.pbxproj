@@ -1,0 +1,529 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DC045CF530C54E6500FE6166 /* YesManApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045CF430C54E6500FE6166 /* YesManApp.swift */; };
+		DC045D0A30C54F0900FE6166 /* YesManEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D0930C54EF500FE6166 /* YesManEntry.swift */; };
+		DC045D0C30C550A200FE6166 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = DC045D0B30C550A200FE6166 /* GoogleService-Info.plist */; };
+		DC045D0F30C550F300FE6166 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = DC045D0E30C550F300FE6166 /* FirebaseAuth */; };
+		DC045D1130C550F300FE6166 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = DC045D1030C550F300FE6166 /* FirebaseFirestore */; };
+		DC045D1530C5520D00FE6166 /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D1430C5520700FE6166 /* AuthenticationService.swift */; };
+		DC045D1730C5528500FE6166 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D1630C5524700FE6166 /* AuthViewModel.swift */; };
+		DC045D1B30C5535700FE6166 /* ResponseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D1A30C5535700FE6166 /* ResponseService.swift */; };
+		DC045D1D30C553C800FE6166 /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D1C30C553C800FE6166 /* DatabaseService.swift */; };
+		DC045D2130C554EA00FE6166 /* SpeechRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2030C554EA00FE6166 /* SpeechRecognitionService.swift */; };
+		DC045D2330C5560E00FE6166 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2230C5560E00FE6166 /* HomeViewModel.swift */; };
+		DC045D2530C5563B00FE6166 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2430C5563A00FE6166 /* HistoryViewModel.swift */; };
+		DC045D2C30C559C600FE6166 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2B30C559C600FE6166 /* StorageService.swift */; };
+		DC045D2D30C55ADD00FE6166 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2A30C5581700FE6166 /* EntryDetailView.swift */; };
+		DC045D2E30C55AE400FE6166 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2930C557A100FE6166 /* HistoryView.swift */; };
+		DC045D2F30C55AE800FE6166 /* PhotoUploadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2830C5575600FE6166 /* PhotoUploadView.swift */; };
+		DC045D3030C55AEE00FE6166 /* AskQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2730C556D100FE6166 /* AskQuestionView.swift */; };
+		DC045D3130C55AF300FE6166 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D2630C5567400FE6166 /* HomeView.swift */; };
+		DC045D3230C55AF800FE6166 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D1930C552F400FE6166 /* SignUpView.swift */; };
+		DC045D3330C55AFD00FE6166 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC045D1830C552C500FE6166 /* LoginView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DC045CF130C54E6500FE6166 /* YesMan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YesMan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC045CF430C54E6500FE6166 /* YesManApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YesManApp.swift; sourceTree = "<group>"; };
+		DC045D0930C54EF500FE6166 /* YesManEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YesManEntry.swift; sourceTree = "<group>"; };
+		DC045D0B30C550A200FE6166 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		DC045D1430C5520700FE6166 /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationService.swift; sourceTree = "<group>"; };
+		DC045D1630C5524700FE6166 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		DC045D1830C552C500FE6166 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		DC045D1930C552F400FE6166 /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		DC045D1A30C5535700FE6166 /* ResponseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseService.swift; sourceTree = "<group>"; };
+		DC045D1C30C553C800FE6166 /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		DC045D2030C554EA00FE6166 /* SpeechRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognitionService.swift; sourceTree = "<group>"; };
+		DC045D2230C5560E00FE6166 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		DC045D2430C5563A00FE6166 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		DC045D2630C5567400FE6166 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		DC045D2730C556D100FE6166 /* AskQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskQuestionView.swift; sourceTree = "<group>"; };
+		DC045D2830C5575600FE6166 /* PhotoUploadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoUploadView.swift; sourceTree = "<group>"; };
+		DC045D2930C557A100FE6166 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		DC045D2A30C5581700FE6166 /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		DC045D2B30C559C600FE6166 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DC045CF330C54E6500FE6166 /* YesMan */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = YesMan;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC045CEE30C54E6500FE6166 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC045D0F30C550F300FE6166 /* FirebaseAuth in Frameworks */,
+				DC045D1130C550F300FE6166 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DC045CE830C54E6500FE6166 = {
+			isa = PBXGroup;
+			children = (
+				DC045D0B30C550A200FE6166 /* GoogleService-Info.plist */,
+				DC045D0330C54EA600FE6166 /* Views */,
+				DC045D0230C54E9900FE6166 /* ViewModels */,
+				DC045D0130C54E9200FE6166 /* Services */,
+				DC045D0030C54E8800FE6166 /* Models */,
+				DC045CFF30C54E7C00FE6166 /* App */,
+				DC045CF330C54E6500FE6166 /* YesMan */,
+				DC045CF230C54E6500FE6166 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC045CF230C54E6500FE6166 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC045CF130C54E6500FE6166 /* YesMan.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DC045CFF30C54E7C00FE6166 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DC045CF430C54E6500FE6166 /* YesManApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DC045D0030C54E8800FE6166 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D0930C54EF500FE6166 /* YesManEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DC045D0130C54E9200FE6166 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D2B30C559C600FE6166 /* StorageService.swift */,
+				DC045D2030C554EA00FE6166 /* SpeechRecognitionService.swift */,
+				DC045D1C30C553C800FE6166 /* DatabaseService.swift */,
+				DC045D1A30C5535700FE6166 /* ResponseService.swift */,
+				DC045D1430C5520700FE6166 /* AuthenticationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DC045D0230C54E9900FE6166 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D2430C5563A00FE6166 /* HistoryViewModel.swift */,
+				DC045D2230C5560E00FE6166 /* HomeViewModel.swift */,
+				DC045D1630C5524700FE6166 /* AuthViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DC045D0330C54EA600FE6166 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D0830C54ED900FE6166 /* History */,
+				DC045D0730C54ED300FE6166 /* Photos */,
+				DC045D0630C54EC400FE6166 /* Questions */,
+				DC045D0530C54EBE00FE6166 /* Home */,
+				DC045D0430C54EB400FE6166 /* Authentication */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DC045D0430C54EB400FE6166 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D1930C552F400FE6166 /* SignUpView.swift */,
+				DC045D1830C552C500FE6166 /* LoginView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		DC045D0530C54EBE00FE6166 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D2630C5567400FE6166 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		DC045D0630C54EC400FE6166 /* Questions */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D2730C556D100FE6166 /* AskQuestionView.swift */,
+			);
+			path = Questions;
+			sourceTree = "<group>";
+		};
+		DC045D0730C54ED300FE6166 /* Photos */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D2830C5575600FE6166 /* PhotoUploadView.swift */,
+			);
+			path = Photos;
+			sourceTree = "<group>";
+		};
+		DC045D0830C54ED900FE6166 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				DC045D2A30C5581700FE6166 /* EntryDetailView.swift */,
+				DC045D2930C557A100FE6166 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DC045CF030C54E6500FE6166 /* YesMan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC045CFC30C54E6700FE6166 /* Build configuration list for PBXNativeTarget "YesMan" */;
+			buildPhases = (
+				DC045CED30C54E6500FE6166 /* Sources */,
+				DC045CEE30C54E6500FE6166 /* Frameworks */,
+				DC045CEF30C54E6500FE6166 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DC045CF330C54E6500FE6166 /* YesMan */,
+			);
+			name = YesMan;
+			packageProductDependencies = (
+				DC045D0E30C550F300FE6166 /* FirebaseAuth */,
+				DC045D1030C550F300FE6166 /* FirebaseFirestore */,
+			);
+			productName = YesMan;
+			productReference = DC045CF130C54E6500FE6166 /* YesMan.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC045CE930C54E6500FE6166 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					DC045CF030C54E6500FE6166 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = DC045CEC30C54E6500FE6166 /* Build configuration list for PBXProject "YesMan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC045CE830C54E6500FE6166;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DC045D0D30C550F300FE6166 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DC045CF230C54E6500FE6166 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DC045CF030C54E6500FE6166 /* YesMan */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC045CEF30C54E6500FE6166 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC045D0C30C550A200FE6166 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC045CED30C54E6500FE6166 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC045D2D30C55ADD00FE6166 /* EntryDetailView.swift in Sources */,
+				DC045D1730C5528500FE6166 /* AuthViewModel.swift in Sources */,
+				DC045D2130C554EA00FE6166 /* SpeechRecognitionService.swift in Sources */,
+				DC045D2530C5563B00FE6166 /* HistoryViewModel.swift in Sources */,
+				DC045D3030C55AEE00FE6166 /* AskQuestionView.swift in Sources */,
+				DC045D2E30C55AE400FE6166 /* HistoryView.swift in Sources */,
+				DC045D1D30C553C800FE6166 /* DatabaseService.swift in Sources */,
+				DC045D2F30C55AE800FE6166 /* PhotoUploadView.swift in Sources */,
+				DC045D2330C5560E00FE6166 /* HomeViewModel.swift in Sources */,
+				DC045D1B30C5535700FE6166 /* ResponseService.swift in Sources */,
+				DC045D0A30C54F0900FE6166 /* YesManEntry.swift in Sources */,
+				DC045D3330C55AFD00FE6166 /* LoginView.swift in Sources */,
+				DC045D3230C55AF800FE6166 /* SignUpView.swift in Sources */,
+				DC045CF530C54E6500FE6166 /* YesManApp.swift in Sources */,
+				DC045D3130C55AF300FE6166 /* HomeView.swift in Sources */,
+				DC045D2C30C559C600FE6166 /* StorageService.swift in Sources */,
+				DC045D1530C5520D00FE6166 /* AuthenticationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DC045CFA30C54E6700FE6166 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DC045CFB30C54E6700FE6166 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DC045CFD30C54E6700FE6166 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Yes Man uses your camera to take photos for approval.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Yes Man uses your microphone to record voice questions.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Yes Man lets you select photos for approval.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Yes Man converts your spoken questions into editable text.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jk.YesMan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DC045CFE30C54E6700FE6166 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Yes Man uses your camera to take photos for approval.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Yes Man uses your microphone to record voice questions.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Yes Man lets you select photos for approval.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Yes Man converts your spoken questions into editable text.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jk.YesMan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DC045CEC30C54E6500FE6166 /* Build configuration list for PBXProject "YesMan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC045CFA30C54E6700FE6166 /* Debug */,
+				DC045CFB30C54E6700FE6166 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC045CFC30C54E6700FE6166 /* Build configuration list for PBXNativeTarget "YesMan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC045CFD30C54E6700FE6166 /* Debug */,
+				DC045CFE30C54E6700FE6166 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DC045D0D30C550F300FE6166 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DC045D0E30C550F300FE6166 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DC045D0D30C550F300FE6166 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		DC045D1030C550F300FE6166 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DC045D0D30C550F300FE6166 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DC045CE930C54E6500FE6166 /* Project object */;
+}
